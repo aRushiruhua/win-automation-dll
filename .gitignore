@@ -1,0 +1,36 @@
+# ===== 构建输出 =====
+build/
+cmake-build-*/
+out/
+
+# ===== 第三方大体积二进制（请按 README「环境准备」自行下载放置） =====
+tools/opencv/
+tools/*.zip
+tools/*.exe
+third_party/onnxruntime/
+third_party/*.zip
+
+# ===== 编译中间产物 / 二进制 =====
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.ipch
+*.log
+
+# ===== IDE / 编辑器 =====
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# ===== 内部工具（依赖私有 gate 头文件，不适合公开） =====
+instrument_gate.ps1
+
+# ===== 系统 =====
+Thumbs.db
+desktop.ini

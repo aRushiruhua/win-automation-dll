@@ -1,0 +1,13 @@
+// ================================================================
+//  ocr_resources.rc — PP-OCRv5 模型资源（嵌入 DLL）
+//  编译时把 onnx 模型和字典打包进 DLL，运行时从资源加载到内存，
+//  用户无需任何外部文件。
+// ================================================================
+
+#include <windows.h>
+
+// 101: det 检测模型  102: rec 识别模型  103: cls 方向分类  104: 字典
+101 RCDATA "..\\third_party\\models\\det.onnx"
+102 RCDATA "..\\third_party\\models\\rec.onnx"
+103 RCDATA "..\\third_party\\models\\cls.onnx"
+104 RCDATA "..\\third_party\\models\\dict.txt"
