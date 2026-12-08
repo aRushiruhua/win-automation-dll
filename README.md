@@ -15,6 +15,19 @@
 | 摄像头采集 | Media Foundation 设备枚举、抓帧、RTSP/URL 流、预览 | — |
 | 调试悬浮窗 | 独立置顶预览窗口：显示帧、框选取坐标、点击回传、快照存盘 | — |
 
+## 快速开始（下载预编译版，无需编译）
+
+到 [Releases](https://github.com/aRushiruhua/win-automation-dll/releases) 下载 `win-automation-dll-vX.X.X-win-x64.zip`，解压得到 4 个 DLL：
+
+```
+opencv_findimage.dll              # 主 DLL（OCR 模型已内嵌）
+opencv_world4100.dll              # OpenCV 运行时
+opencv_videoio_ffmpeg4100_64.dll  # OpenCV 视频运行时
+onnxruntime.dll                   # 推理引擎
+```
+
+放到你的 exe 同目录即可加载使用。环境要求：Windows 10 1903+ x64。
+
 ## 快速上手（Go 调用示例）
 
 ```go
